@@ -2,7 +2,7 @@
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "http://store-saarthi-backend.ap-south-1.elasticbeanstalk.com/api/$1"
+      "dest": "https://store-saathi-backend-74733258625.asia-south1.run.app/api"
     }
   ]
 }
