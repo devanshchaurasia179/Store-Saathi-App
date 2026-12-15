@@ -1,8 +1,8 @@
 {
-  "routes": [
+  "rewrites": [
     {
-      "src": "/api/(.*)",
-      "dest": "https://store-saathi-backend-74733258625.asia-south1.run.app/api"
+      "source": "/api/:path*",
+      "destination": "https://store-saathi-backend-74733258625.asia-south1.run.app/api/:path*"
     }
   ]
 }
